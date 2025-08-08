@@ -1,3 +1,3 @@
 # project-demo
 This is my first Git Repository.
-Author - Aaditya
+Author - Aaditya Thakur
